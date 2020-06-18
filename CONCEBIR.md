@@ -1,7 +1,7 @@
 # GEMAS DE APRENDIZAJE
 
 ## DECLARACIÓN DE LA SITUACIÓN
-La baja calidad en la educación que le brindan a las personas con síndrome de Down, ya que en la mayoría de espacios de aprendizaje dirigido a estos chicos no cuentan con las herramientas necesarias para su correcta formación también en el aula no seguir una guía enviada por el ministerio de educación en la mayoría de los casos dificulta esta labor.
+Basada en nuestra experiencia la baja calidad en la educación que le brindan a las personas con síndrome de Down, ya que en la mayoría de espacios de aprendizaje dirigido a estos chicos no cuentan con las herramientas necesarias para su correcta formación también en el aula no seguir una guía enviada por el ministerio de educación en la mayoría de los casos dificulta esta labor.
 ## INTERESADOS
 ### PERSONAS QUE USARÍAN EL SISTEMA.
 * Maestros
