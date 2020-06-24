@@ -48,3 +48,4 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 
 # DIAGRAMA DE CASOS DE USO
 
+![](Diagrama de caso de uso.png)
