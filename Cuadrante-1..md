@@ -30,7 +30,6 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 ## ENTIDADES.
 * Instituciones de educación
 
-
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz2.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz3.PNG?raw=true)
@@ -45,12 +44,6 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 * Personas con síndrome de Down
 
 
-# CASOS DE USO
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Casos%20de%20uso.PNG?raw=true)
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Casos%20de%20uso2.PNG?raw=true)
-
-# DIAGRAMA DE CASOS DE USO
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Diagrama%20casos%20de%20uso.PNG?raw=true)
 
 
 
