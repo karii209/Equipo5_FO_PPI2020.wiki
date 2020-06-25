@@ -1,12 +1,8 @@
 <table>
   <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Sábado</th>
-  </tr>
-  <tr>
     <td>Soleado</td>
     <td>Mayormente soleado</td>
+    <td>Parcialmente nublado</td>
     <td>Parcialmente nublado</td>
   </tr>
   <tr>
