@@ -2,6 +2,7 @@
 
 
 # **DIAGRAMA DE ESPINA DE PESCADO.**
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Espina%20de%20pescado.PNG?raw=true)
 
 ## **DECLARACIÓN DE LA SITUACIÓN.**
 Basada en nuestra experiencia la baja calidad en la educación que le brindan a las personas con síndrome de Down, ya que en la mayoría de espacios de aprendizaje dirigido a estos chicos no cuentan con las herramientas necesarias para su correcta formación también en el aula no seguir una guía enviada por el ministerio de educación en la mayoría de los casos dificulta esta labor.
@@ -31,10 +32,12 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 
 
 # EN LA MATRIZ DE IDENTIFICACIÓN DE INTERESADOS UBIQUE A CADA UNO DE SUS INTERESADOS.
-
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz.PNG?raw=true)
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz2.PNG?raw=true)
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz3.PNG?raw=true)
 
 # TABLERO DE VISIÓN
-
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Visi%C3%B3n.PNG?raw=true)
 
 # ACTORES DEL SISTEMA
 * Administrador
@@ -44,11 +47,12 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 
 
 # CASOS DE USO
-
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Casos%20de%20uso.PNG?raw=true)
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Casos%20de%20uso2.PNG?raw=true)
 
 # DIAGRAMA DE CASOS DE USO
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Diagrama%20casos%20de%20uso.PNG?raw=true)
 
-![](Diagrama de caso de uso.png)
 
 
 
