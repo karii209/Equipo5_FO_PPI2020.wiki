@@ -31,7 +31,6 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 * Instituciones de educación
 
 
-# EN LA MATRIZ DE IDENTIFICACIÓN DE INTERESADOS UBIQUE A CADA UNO DE SUS INTERESADOS.
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz2.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz3.PNG?raw=true)
