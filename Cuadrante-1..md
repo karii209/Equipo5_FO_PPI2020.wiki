@@ -5,10 +5,10 @@
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Espina%20de%20pescado.PNG?raw=true)
 
 ## **DECLARACIÓN DE LA SITUACIÓN.**
-Basada en nuestra experiencia la baja calidad en la educación que le brindan a las personas con síndrome de Down, ya que en la mayoría de espacios de aprendizaje dirigido a estos chicos no cuentan con las herramientas necesarias para su correcta formación también en el aula no seguir una guía enviada por el ministerio de educación en la mayoría de los casos dificulta esta labor.
+Basada en nuestra experiencia la baja calidad en la educación que le brindan a las personas con síndrome de Down,(por que) ya que en la mayoría de espacios de aprendizaje dirigido a estos chicos no cuentan con las herramientas necesarias para su correcta formación también en el aula no seguir una guía enviada por el ministerio de educación en la mayoría de los casos dificulta esta labor.
 ## **INTERESADOS**
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/captura%20interesados..PNG?raw=true)
-### ## PERSONAS QUE USARÍAN EL SISTEMA.
+###  PERSONAS QUE USARÍAN EL SISTEMA.
 * Maestros
 * Padres de familia
 * Administración de instituciones
