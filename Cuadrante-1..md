@@ -18,14 +18,6 @@ Basada en nuestra experiencia: la baja calidad en la educación que le brindan a
 * Maestros
 * Personas con síndrome de Down
 
-# **DESCRIPCIÓN DE LA VISIÓN DEL PRODUCTO**
-Es un servicio para maestros y padres de familia, que carecen de las herramientas de aprendizaje necesarias referente a las personas con síndrome de Down, debido a la cantidad de alumnos (De 30 a 35 personas por grupo). Será una app móvil se llamada “GEMAS DE APRENDIZAJE”. La cual permitirá a los padres, maestros y usuarios tener una guía como métodos de enseñanza, ya sea en casa o en la institución.  El propósito de Nuestra app ayudar en la enseñanza de estas personas de una forma más eficaz y práctica.
-
-# Validación.
-
-
-
-
 
 ## ENTIDADES.
 * Instituciones de educación
@@ -34,8 +26,12 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz2.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Matriz3.PNG?raw=true)
 
+# **DESCRIPCIÓN DE LA VISIÓN DEL PRODUCTO**
+Es un servicio para maestros y padres de familia, que carecen de las herramientas de aprendizaje necesarias referente a las personas con síndrome de Down, debido a la cantidad de alumnos (De 30 a 35 personas por grupo). Será una app móvil se llamada “GEMAS DE APRENDIZAJE”. La cual permitirá a los padres, maestros y usuarios tener una guía como métodos de enseñanza, ya sea en casa o en la institución.  El propósito de Nuestra app ayudar en la enseñanza de estas personas de una forma más eficaz y práctica.
+
 # TABLERO DE VISIÓN
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Visi%C3%B3n.PNG?raw=true)
+# Validación.
 
 # ACTORES DEL SISTEMA
 * Administrador
