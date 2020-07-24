@@ -32,6 +32,7 @@ Es un servicio para maestros y padres de familia, que carecen de las herramienta
 # TABLERO DE VISIÓN
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Visi%C3%B3n.PNG?raw=true)
 # Validación.
+https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Validaci%C3%B3n.png?raw=true
 
 # ACTORES DEL SISTEMA
 * Administrador
