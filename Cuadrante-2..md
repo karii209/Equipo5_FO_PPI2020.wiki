@@ -104,6 +104,3 @@ https://marvelapp.com/prototype/63a82g8
 </tr>
 </table>
 
-## Mapa de Historias de Usuario
-![](https://raw.githubusercontent.com/SebasRpox/Equipo6_FO_PPI2020/master/map.JPG)
-Link: https://miro.com/app/board/o9J_koWZ74w=/
