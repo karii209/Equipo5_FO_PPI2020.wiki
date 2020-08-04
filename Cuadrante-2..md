@@ -8,11 +8,10 @@ GEMAS DE APRENDIZAJE.
 https://marvelapp.com/prototype/63a82g8
 
 # Historia de usuarios
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/historia.PNG?raw=true)
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Hiatorias%20de%20usuario.PNG?raw=true)
 # Criterios de aceptación
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios.PNG)
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios1.PNG)
-
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios.PNG?raw=true)
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios1.PNG?raw=true)
 ## Historias de Usuario y Criterios de Aceptación
 <table>
   <tr>
