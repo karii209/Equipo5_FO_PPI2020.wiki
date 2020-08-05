@@ -16,20 +16,14 @@ https://marvelapp.com/prototype/63a82g8
 ## Historias de Usuario y Criterios de Aceptación
 <table>
   <tr>
-    <th>ID</th>
-    <th>Rol</th>
-    <th>Característica/Funcionalidad</th>
-    <th>Razon/Resultado</th>
-    <th>Escenario</th>
-    <th>Criterio de aceptación</th>
-    <th>Contexto</th>
-    <th>Evento</th>
-    <th>Resultado/Comportamiento esperado</th>
+    <th>Historias de usuario.</th>
+    <th>Criterios de aceptación.</th>
   </tr>
+
   <tr> 
     <td rowspan = "2">1</td>
-    <td rowspan = "2">Como un estudiante previamente registrado en la aplicación móvil</td>
-    <td rowspan = "2">Requiero ver el estado de mi cuenta.</td>
+    <td rowspan = "2">1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</td>
+    <td rowspan = "2"> Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</td>
     <td rowspan = "2">Para poder acceder a cada materia y actividad.</td>
     <td >1</td>
     <td>Visualización exitosa.</td>
@@ -65,7 +59,42 @@ https://marvelapp.com/prototype/63a82g8
      nota una inconsistencia debido a que el usuario no hace parte de la app</td>
     <td>El sistema muestra una alerta diciendo "Usted no tiene permisos para visualizar el contenido de esta aplicación"</td>
 </tr>
+<tr>
+    <td>3</td>
+    <td>Como un usuario nuevo</td>
+    <td>Requiere registrarse</td>
+    <td>Para darle un buen uso a la aplicación móvil</td>
+    <td>1</td>
+    <td>Registro exitoso</td>
+    <td>El nuevo usuario llena todos los datos necesarios correctamente.</td>
+    <td>Da click en el botón "registrarse" y llenar sus datos en el registro dirigido a el(usuario(estudiante),docente o acudiente)</td>
+    <td>Muestra un mensaje diciendo: "Registro exitoso"</td>
+</tr>
 
+<tr>
+    <td>4</td>
+    <td>Como un Usuario o estudiante</td>
+    <td>Requiero ver la información de las áreas (materias) y actividades que ofrece la app </td>
+    <td>Para que la experiencia sea mucho más segura y rápido para mi y para los usuarios.</td>
+    <td>1</td>
+    <td>Visualización exitosa</td>
+    <td>Cuando el usuario está previamente registrado</td>
+    <td>Al presionar el botón "menu"- "materias"-"artes"</td>
+    <td>El sistema muestra la información y actividades de la materia que está disponible</td>
+</tr>
+
+<tr>
+    <td>5</td>
+    <td>Como un docente previamente registrado</td>
+    <td>Requiero contactarme por chat  con mi estudiante</td>
+    <td>Para poder trabajar y revisar de manera óptima e iniciar con mi labor.</td>
+    <td>2</td>
+    <td>Contacto con estudiante y acudiente no exitoso</td>
+    <td>El usuario envía correctamente el mensaje de chat, pero el estudiante no se encuentra conectado a internet</td>
+    <td>Presionar el "chat"- elegir a la persona a la cual se va a enviar el mensaje, escribir el mensaje de chat y presionar 
+     el botón "enviar"</td>
+    <td>El sistema no entrega correctamente el mensaje y le da una alerta a la persona que lo envió diciendo "no se pudo enviar el mensaje debido a que "(El estudiante)nombre de la persona a recibir mensaje" no se encuentra conectado a internet en este momento."</td>
+</tr>
 
 </table>
 
