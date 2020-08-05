@@ -17,17 +17,12 @@ https://marvelapp.com/prototype/63a82g8
 
  Primer encabezado | Segundo encabezado |
 | ------------- | ------------- |
+|1.Como usuario quiero poder elegir temas y así mejorar mi capacidad de aprendizaje e inteligencia|*Tener canciones*Tener un reproductor*Tener derechos de las canciones usadas |
 | Contenido de la celda  | Contenido de la celda  |
 | Contenido de la celda  | Contenido de la celda  |
- Primer encabezado | Segundo encabezado |
-| ------------- | ------------- |
 | Contenido de la celda  | Contenido de la celda  |
 | Contenido de la celda  | Contenido de la celda  |
- Primer encabezado | Segundo encabezado |
-| ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  | Primer encabezado | Segundo encabezado |
-| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  | 
 | Contenido de la celda  | Contenido de la celda  |
 | Contenido de la celda  | Contenido de la celda  |
 
