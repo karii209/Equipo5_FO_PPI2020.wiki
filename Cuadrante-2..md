@@ -106,4 +106,5 @@ https://marvelapp.com/prototype/63a82g8
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
 ##FLUJO DE TAREAS.
+https://jamboard.google.com/d/1qmg_VfTJ-0ROuCuSDN5houExH6LyHws4uqcH4-z2Gl8/edit?usp=sharing
 
