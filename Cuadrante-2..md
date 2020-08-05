@@ -44,6 +44,11 @@ https://marvelapp.com/prototype/63a82g8
 
 </table>
 
+| Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
+
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
 ##FLUJO DE TAREAS.
