@@ -31,13 +31,13 @@ https://marvelapp.com/prototype/63a82g8
    
   </tr>
 <tr> 
-    <td rowspan = "2">Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</td>
-    <td rowspan = "2">
+    <th rowspan = "2">Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</th>
+    <th rowspan = "2">
 * Tener canciones
 
 * Tener un reproductor
 
-* Tener derechos de las canciones usadas </td>
+* Tener derechos de las canciones usadas </th>
    
   </tr>
 
