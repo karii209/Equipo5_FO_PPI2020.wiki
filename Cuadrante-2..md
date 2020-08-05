@@ -15,21 +15,21 @@ https://marvelapp.com/prototype/63a82g8
 
 ## Historias de Usuario y Criterios de Aceptación  
 
-| Historias de usuario. | Criterios de aceptación. |
+ Primer encabezado | Segundo encabezado |
 | ------------- | ------------- |
-| Como usuario quiero tener opciones para escuchar música y así     |
-|mejorar mi estado de ánimo progresando en mi inteligencia emocional ||* Tener canciones * Tener un reproductor *Tener derechos de las canciones usadas |
-| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional|  |* Tener canciones
-|
-|* Tener un reproductor
-|
-|* Tener derechos de las canciones usadas |
-|
-|
-|
-|
-|
-
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
+ Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
+ Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  | Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
 
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
