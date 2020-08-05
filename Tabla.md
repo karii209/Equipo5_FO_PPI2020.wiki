@@ -1,4 +1,5 @@
 <table>
+
   <tr>
 
     <td>Parcialmente nublado</td>
@@ -25,7 +26,6 @@
     <td>S 16 km/h</td>
     <td>S 16 km/h</td>
     <td>S 16 km/h</td>
- 
  
   </tr>
 </table>
