@@ -12,6 +12,7 @@ https://marvelapp.com/prototype/63a82g8
 # Criterios de aceptación
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios1.PNG?raw=true)
+
 ## Historias de Usuario y Criterios de Aceptación
 <table>
   <tr>
@@ -65,42 +66,7 @@ https://marvelapp.com/prototype/63a82g8
     <td>El sistema muestra una alerta diciendo "Usted no tiene permisos para visualizar el contenido de esta aplicación"</td>
 </tr>
 
-<tr>
-    <td>3</td>
-    <td>Como un usuario nuevo</td>
-    <td>Requiere registrarse</td>
-    <td>Para darle un buen uso a la aplicación móvil</td>
-    <td>1</td>
-    <td>Registro exitoso</td>
-    <td>El nuevo usuario llena todos los datos necesarios correctamente.</td>
-    <td>Da click en el botón "registrarse" y llenar sus datos en el registro dirigido a el(usuario(estudiante),docente o acudiente)</td>
-    <td>Muestra un mensaje diciendo: "Registro exitoso"</td>
-</tr>
 
-<tr>
-    <td>4</td>
-    <td>Como un Usuario o estudiante</td>
-    <td>Requiero ver la información de las áreas (materias) y actividades que ofrece la app </td>
-    <td>Para que la experiencia sea mucho más segura y rápido para mi y para los usuarios.</td>
-    <td>1</td>
-    <td>Visualización exitosa</td>
-    <td>Cuando el usuario está previamente registrado</td>
-    <td>Al presionar el botón "menu"- "materias"-"artes"</td>
-    <td>El sistema muestra la información y actividades de la materia que está disponible</td>
-</tr>
-
-<tr>
-    <td>5</td>
-    <td>Como un docente previamente registrado</td>
-    <td>Requiero contactarme por chat  con mi estudiante</td>
-    <td>Para poder trabajar y revisar de manera óptima e iniciar con mi labor.</td>
-    <td>2</td>
-    <td>Contacto con estudiante y acudiente no exitoso</td>
-    <td>El usuario envía correctamente el mensaje de chat, pero el estudiante no se encuentra conectado a internet</td>
-    <td>Presionar el "chat"- elegir a la persona a la cual se va a enviar el mensaje, escribir el mensaje de chat y presionar 
-     el botón "enviar"</td>
-    <td>El sistema no entrega correctamente el mensaje y le da una alerta a la persona que lo envió diciendo "no se pudo enviar el mensaje debido a que "(El estudiante)nombre de la persona a recibir mensaje" no se encuentra conectado a internet en este momento."</td>
-</tr>
 </table>
 
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
