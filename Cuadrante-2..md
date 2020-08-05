@@ -24,8 +24,7 @@ https://marvelapp.com/prototype/63a82g8
 | 5. Como usuario quiero tener un temporizador para tener pausas activas, descansar y mejorar mi desempeño| * Tener registro de la hora que entro al aplicativo * Dar la elección al usuario de poder poner un tiempo de trabajo y uno de pausas activas diferente al predeterminado * Tener la opción de pausar y reanudar el temporizador  |
 | 6. Como usuario quiero poder registrarme con mi correo o facebook para una experiencia más personalizada | * Tener la opción de sincronizar con Google y Facebook.  | 
 | 7. Como usuario quiero una encuesta inicial para una experiencia más personalizada | * Guardar respuestas * Tener preguntas relacionadas a la inteligencia emocional y física * Tener preguntas que personalicen el aplicativo  |
-| 8. Como usuario quiero preguntas relacionadas con los temas del aplicativo | * Tener preguntas sobre los temas propuestos.
-* Guardar la respuesta a la pregunta  |
+| 8. Como usuario quiero preguntas relacionadas con los temas del aplicativo | * Tener preguntas sobre los temas propuestos. * Guardar la respuesta a la pregunta  |
 
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
