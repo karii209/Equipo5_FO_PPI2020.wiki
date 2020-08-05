@@ -17,14 +17,12 @@ https://marvelapp.com/prototype/63a82g8
 
 | Historias de usuario. | Criterios de aceptación. |
 | ------------- | ------------- |
-| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional  | 
-* Tener canciones
+| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional  | * Tener canciones
 
 * Tener un reproductor
 
 * Tener derechos de las canciones usadas  |
-| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional  |
- * Tener canciones
+| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional  |* Tener canciones
 
 * Tener un reproductor
 
