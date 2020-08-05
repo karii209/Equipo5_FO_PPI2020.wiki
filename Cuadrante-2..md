@@ -22,14 +22,14 @@ https://marvelapp.com/prototype/63a82g8
 
   <tr> 
     <td rowspan = "2">1</td>
-    <td rowspan = "2">1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</td>
-    <td rowspan = "2"> Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</td>
-    <td rowspan = "2">Para poder acceder a cada materia y actividad.</td>
-    <td >1</td>
-    <td>Visualización exitosa.</td>
-    <td>Cuando el estudiante, docente y/o acudiente estén previamente registrados </td>
-    <td>Al presionar el botón "Menu"</td>
-    <td>El sistema muestra las actividades correctamente(areas,juegos,quiz,etc)</td>
+    <td rowspan = "2"> Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</td>
+    <td rowspan = "2">* Tener canciones
+
+* Tener un reproductor
+
+* Tener derechos de las canciones usadas</td>
+    <td> rowspan = "2">Para poder acceder a cada materia y actividad.</td>
+    
   </tr>
   <tr>
     <td>2</td>
