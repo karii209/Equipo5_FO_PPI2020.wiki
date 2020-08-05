@@ -13,41 +13,22 @@ https://marvelapp.com/prototype/63a82g8
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios.PNG?raw=true)
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/criterios1.PNG?raw=true)
 
-## Historias de Usuario y Criterios de Aceptación
-<table>
-  <tr>
-    <th>Historias de usuario.</th>
-    <th>Criterios de aceptación.</th>
-  </tr>
+## Historias de Usuario y Criterios de Aceptación  
 
-  <tr> 
-    <td rowspan = "2">Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</td>
-    <td rowspan = "2">
-* Tener canciones
-
-* Tener un reproductor
-
-* Tener derechos de las canciones usadas </td>
-   
-  </tr>
-<tr> 
-    <th>Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</th>
-    <th>
-* Tener canciones
-
-* Tener un reproductor
-
-* Tener derechos de las canciones usadas </th>
-   
-  </tr>
-
-
-</table>
-
-| Primer encabezado | Segundo encabezado |
+| Historias de usuario. | Criterios de aceptación. |
 | ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional  | 
+* Tener canciones
+
+* Tener un reproductor
+
+* Tener derechos de las canciones usadas  |
+| Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional  |
+ * Tener canciones
+
+* Tener un reproductor
+
+* Tener derechos de las canciones usadas |
 
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
