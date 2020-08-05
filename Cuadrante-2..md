@@ -15,16 +15,17 @@ https://marvelapp.com/prototype/63a82g8
 
 ## Historias de Usuario y Criterios de Aceptación  
 
- Primer encabezado | Segundo encabezado |
+| Historias de usuario| Criterios de aceptación |
 | ------------- | ------------- |
-|1.Como usuario quiero poder elegir temas y así mejorar mi capacidad de aprendizaje e inteligencia|*Tener canciones *Tener un reproductor *Tener derechos de las canciones usadas |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  | 
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+|1.Como usuario quiero poder elegir temas y así mejorar mi capacidad de aprendizaje e inteligencia|*Tener Actividades *Tener una herramienta alterna *Tener derechos de las herramientas usadas |
+| 2. Como usuario quiero diversas actividades didácticas para expresar de mejor manera  mi inteligencia física y emocional. | * Tener varias actividades para escoger * Tener diferentes categorías de actividades * Guardar la actividad terminada para el informe |
+| 3. Como usuario administrador quiero añadir actividades y depronto  música para dar nuevas posibilidades de mejorar la inteligencia  a los usuarios  | * Opciones para subir * Tener el tipo de usuario administrador * Poder decir que categoría es, sea actividad o música * Pasar por un filtro donde los desarrolladores permiten subirla o no. |
+| 4. Como usuario deseo ver el registro de mi progreso | * Guardar el progreso de las actividades * Guardar la respuesta del usuario |
+| 5. Como usuario quiero tener un temporizador para tener pausas activas, descansar y mejorar mi desempeño| * Tener registro de la hora que entro al aplicativo * Dar la elección al usuario de poder poner un tiempo de trabajo y uno de pausas activas diferente al predeterminado * Tener la opción de pausar y reanudar el temporizador  |
+| 6. Como usuario quiero poder registrarme con mi correo o facebook para una experiencia más personalizada | * Tener la opción de sincronizar con Google y Facebook.  | 
+| 7. Como usuario quiero una encuesta inicial para una experiencia más personalizada | * Guardar respuestas * Tener preguntas relacionadas a la inteligencia emocional y física * Tener preguntas que personalicen el aplicativo  |
+| 8. Como usuario quiero preguntas relacionadas con los temas del aplicativo | * Tener preguntas sobre los temas propuestos.
+* Guardar la respuesta a la pregunta  |
 
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
