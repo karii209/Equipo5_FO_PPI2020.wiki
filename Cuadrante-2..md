@@ -32,20 +32,16 @@ https://marvelapp.com/prototype/63a82g8
    
     
   </tr>
-  <tr>
-    <td>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</td>
-    <td>
-* Tener varias actividades para escoger
+
+
+<tr> 
+    <td rowspan = "Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional"</td>
+</td>
+    <td rowspan = "* Tener varias actividades para escoger
 
 * Tener diferentes categorías de actividades
 
-* Guardar la actividad terminada para el informe</td>
-    
-</tr>
-
-<tr> 
-    <td rowspan = "2">2</td>
-    <td rowspan = "2">Como un Acudiente </td>
+* Guardar la actividad terminada para el informe" </td>
     <td rowspan = "2">Quiero estar al tanto de la información de mis hijos</td>
     <td rowspan = "2">Para poder ver que realiza dentro de la aplicación y como es su desempeño en esta.</td>
     <td >1</td>
