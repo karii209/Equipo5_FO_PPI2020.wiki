@@ -31,8 +31,8 @@ https://marvelapp.com/prototype/63a82g8
    
   </tr>
 <tr> 
-    <th rowspan = "2">Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</th>
-    <th rowspan = "2">
+    <th>Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</th>
+    <th>
 * Tener canciones
 
 * Tener un reproductor
