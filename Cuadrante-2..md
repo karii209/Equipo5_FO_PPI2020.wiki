@@ -31,11 +31,11 @@ https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?
 ##FLUJO DE TAREAS.
 https://jamboard.google.com/d/1qmg_VfTJ-0ROuCuSDN5houExH6LyHws4uqcH4-z2Gl8/edit?usp=sharing
 
-##Levantamiento de requisitos
+##*Levantamiento de requisitos*
 
-##Actores:Usuario
+##*Actores:Usuario*
 
-Requisitos funcionales.
+*Requisitos funcionales*.
 ° Los jóvenes y adultos necesitan desarrollar habilidades de aprendizaje y expresión, adecuadas permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.
 
 ° Preguntar al usuario unos días después del registro si trabaja, estudia o a que se dedica.
@@ -54,7 +54,7 @@ Requisitos funcionales.
 
 ° Sincronizar con otra aplicación para eventos importantes del usuario.
 
-#Requisitos no funcionales
+#*Requisitos no funcionales*
 ° Aplicación didáctica y fácil de usar.
 
 ° Interfaz del usuario con colores suaves y amigables.
@@ -65,6 +65,6 @@ Requisitos funcionales.
 
 ° Interfaz con poco texto.
 
-Como se va a hacer.
+*Como se va a hacer.*
 ° Usar base de datos para almacenar las respuestas del usuario.
 
