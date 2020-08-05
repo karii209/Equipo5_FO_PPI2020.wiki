@@ -37,7 +37,8 @@ https://marvelapp.com/prototype/63a82g8
 <tr> 
     <td rowspan = "Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional"</td>
 </td>
-    <td rowspan = "* Tener varias actividades para escoger
+    <td rowspan = "
+* Tener varias actividades para escoger
 
 * Tener diferentes categorías de actividades
 
