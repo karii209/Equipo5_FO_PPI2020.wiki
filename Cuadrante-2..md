@@ -31,11 +31,6 @@ https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?
 ## *FLUJO DE TAREAS.*
 https://jamboard.google.com/d/1qmg_VfTJ-0ROuCuSDN5houExH6LyHws4uqcH4-z2Gl8/edit?usp=sharing
 
-## *Levantamiento de requisitos*
-
-## Actores:Usuario
-
-
 ## *Como se va a hacer.*
 ° Usar base de datos para almacenar las respuestas del usuario.
 
