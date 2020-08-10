@@ -35,35 +35,6 @@ https://jamboard.google.com/d/1qmg_VfTJ-0ROuCuSDN5houExH6LyHws4uqcH4-z2Gl8/edit?
 
 ## Actores:Usuario
 
-## *Requisitos funcionales*.
-° Los jóvenes y adultos necesitan desarrollar habilidades de aprendizaje y expresión, adecuadas permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.
-
-° Preguntar al usuario unos días después del registro si trabaja, estudia o a que se dedica.
-
-° Estrategias para mejorar el desarrollo cognitivo (actividades lúdicas y didácticas).
-
-° Reporte mensual al usuario del progreso de sus actividades y aprendizajes durante la semana.
-
-° Diversas opciones de materias para el usuario y que se sienta cómodo.
-
-° Preguntas al usuario acerca de sus actividades para que se sienta en confianza.
-
-° Mensajes emergentes con recordatorios, tips y mensajes positivos.
-
-° Temporizador para realizar actividades y pausas activas colocados por el usuario.
-
-° Sincronizar con otra aplicación para eventos importantes del usuario.
-
-# *Requisitos no funcionales*
-° Aplicación didáctica y fácil de usar.
-
-° Interfaz del usuario con colores suaves y amigables.
-
-° Trato de la app al usuario que le resulte familiar y fácil.
-
-° Buena seguridad de todos sus datos.
-
-° Interfaz con poco texto.
 
 ## *Como se va a hacer.*
 ° Usar base de datos para almacenar las respuestas del usuario.
