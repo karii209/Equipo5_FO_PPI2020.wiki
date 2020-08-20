@@ -26,6 +26,7 @@ https://marvelapp.com/prototype/63a82g8
 | 7. Como usuario quiero una encuesta inicial para una experiencia más personalizada | * Guardar respuestas * Tener preguntas relacionadas a la inteligencia emocional y física * Tener preguntas que personalicen el aplicativo  |
 | 8. Como usuario quiero preguntas relacionadas con los temas del aplicativo | * Tener preguntas sobre los temas propuestos. * Guardar la respuesta a la pregunta  |
 
+## *Metodología OOUX* 
 https://jamboard.google.com/d/1AykrgChZ8JbHomfvXHuXpyZdia3zTlN508Zs1lVGuRk/edit?usp=sharing
 
 ## *FLUJO DE TAREAS.*
