@@ -5,5 +5,3 @@
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Modelo%20relacional.PNG?raw=true)
 # *Inventario de servicios*
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/INVENTARIO%20%231.PNG?raw=true)
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/INVENTARIO%20%232.PNG?raw=true)
-![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/INVENTARIO%20%233.PNG?raw=true)
