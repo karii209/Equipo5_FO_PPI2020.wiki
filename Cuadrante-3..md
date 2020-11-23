@@ -1,5 +1,6 @@
 ## *Gemas De Aprendizaje.* 
 # *Modelo entidad relación*
+![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/imgs/Modelo_Entidad%20Relaci%C3%B3n.PNG?raw=true)
 https://app.lucidchart.com/invitations/accept/575b32b7-da10-4e7b-8efa-4949d78de273
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/modelo%20entidad-relaci%C3%B3n.PNG?raw=true)
 # *Modelo Relacional*
