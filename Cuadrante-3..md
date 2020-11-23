@@ -14,7 +14,7 @@ https://app.lucidchart.com/invitations/accept/65425446-8fe9-4d94-b103-b57627bf04
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/INVENTARIO%20%234.PNG?raw=true)
 
 
-| Nombre| Objetivo ||Método||url|
-| ------------- | ------------- |+
+| Nombre| Objetivo |Método|url|
+| ------------- | ------------- |
 |Registro|*El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación*|*PUT*|*/Login*|
 |Iniciar sesión|*El usuario accede a la página en la cual podrá registrarse.*| |PUT| |/register|
