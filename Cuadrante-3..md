@@ -2,6 +2,7 @@
 # *Modelo entidad relación*
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/modelo%20entidad-relaci%C3%B3n.PNG?raw=true)
 # *Modelo Relacional*
+https://app.lucidchart.com/invitations/accept/65425446-8fe9-4d94-b103-b57627bf0488
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/Modelo%20relacional.PNG?raw=true)
 # *Inventario de servicios*
 ![](https://github.com/karii209/Equipo5_FO_PPI2020/blob/master/INVENTARIO%20%231.PNG?raw=true)
